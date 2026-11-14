@@ -1,6 +1,6 @@
 <div align="center">
 
-# SCOT: Multi-Source Cross-City Transfer with Optimal-Transport Soft-Correspondence Objectives
+# SCOT: Soft Correspondence via Optimal Transport for Multi-Source Cross-City Transfer
 
 **Yuyao Wang, Min Yang, Meng Chen, Weiming Huang, Yilong Yin, Yongshun Gong**
 
