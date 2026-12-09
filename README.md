@@ -8,7 +8,9 @@ Boston University · Shandong University · University of Leeds
 
 *Advances in Neural Information Processing Systems (NeurIPS), 2026*
 
-[[Paper]](https://arxiv.org/abs/2604.07383) &nbsp; [[Slides]](https://github.com/olivia3395/olivia3395.github.io/blob/main/_pages/SCOT.pdf)
+[[Paper]](https://arxiv.org/abs/2604.07383) &nbsp; [[Slides]](https://github.com/olivia3395/olivia3395.github.io/blob/main/_pages/SCOT.pdf) &nbsp; [[Dataset]](https://huggingface.co/datasets/yuyaow/SCOT-cross-city)
+
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-FFD21E?style=flat-square)](https://huggingface.co/datasets/yuyaow/SCOT-cross-city)
 
 </div>
 
