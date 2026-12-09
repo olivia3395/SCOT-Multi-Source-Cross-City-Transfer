@@ -10,7 +10,7 @@ Boston University · Shandong University · University of Leeds
 
 [[Paper]](https://arxiv.org/abs/2604.07383) &nbsp; [[Slides]](https://github.com/olivia3395/olivia3395.github.io/blob/main/_pages/SCOT.pdf) &nbsp; [[Dataset]](https://huggingface.co/datasets/yuyaow/SCOT-cross-city)
 
-[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-FFD21E?style=flat-square)](https://huggingface.co/datasets/yuyaow/SCOT-cross-city)
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-8B5CF6?style=flat-square)](https://arxiv.org/abs/2604.07383) [![arXiv](https://img.shields.io/badge/arXiv-2604.07383-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.07383) [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-FFD21E?style=flat-square)](https://huggingface.co/datasets/yuyaow/SCOT-cross-city)
 
 </div>
 
